@@ -1,0 +1,108 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+/* Begin PBXBuildFile section */
+    B001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A001 /* AppDelegate.swift */; };
+    B003 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A003 /* ViewController.swift */; };
+    B005 /* FloorPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A005 /* FloorPlanView.swift */; };
+    B007 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A007 /* Models.swift */; };
+    B009 /* PricingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A009 /* PricingManager.swift */; };
+    B011 /* LineItemsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A011 /* LineItemsViewController.swift */; };
+    B013 /* LocationSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A013 /* LocationSettingsViewController.swift */; };
+    B015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A015 /* Assets.xcassets */; };
+    B017 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A017 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+    A001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+    A003 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+    A005 /* FloorPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloorPlanView.swift; sourceTree = "<group>"; };
+    A007 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+    A009 /* PricingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PricingManager.swift; sourceTree = "<group>"; };
+    A011 /* LineItemsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineItemsViewController.swift; sourceTree = "<group>"; };
+    A013 /* LocationSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationSettingsViewController.swift; sourceTree = "<group>"; };
+    A015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+    A017 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+    A019 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+    F001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+    G000 = {isa = PBXGroup; children = (G010 /* Products */, G020 /* RoomMeasurePro */); sourceTree = "<group>"; };
+    G010 /* Products */ = {isa = PBXGroup; children = (P000 /* RoomMeasurePro.app */,); name = Products; sourceTree = "<group>"; };
+    G020 /* RoomMeasurePro */ = {isa = PBXGroup; path = RoomMeasurePro; sourceTree = "<group>"; children = (
+        A001 /* AppDelegate.swift */,
+        A003 /* ViewController.swift */,
+        A005 /* FloorPlanView.swift */,
+        A007 /* Models.swift */,
+        A009 /* PricingManager.swift */,
+        A011 /* LineItemsViewController.swift */,
+        A013 /* LocationSettingsViewController.swift */,
+        A015 /* Assets.xcassets */,
+        A017 /* LaunchScreen.storyboard */,
+        A019 /* Info.plist */,
+    ); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+    T000 /* RoomMeasurePro */ = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = C100 /* Build configuration list for PBXNativeTarget "RoomMeasurePro" */;
+      buildPhases = (S001 /* Sources */, F001 /* Frameworks */, R001 /* Resources */);
+      buildRules = ( );
+      dependencies = ( );
+      name = RoomMeasurePro;
+      productName = RoomMeasurePro;
+      productReference = P000 /* RoomMeasurePro.app */;
+      productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+    PRJ /* Project object */ = {
+      isa = PBXProject;
+      attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; };
+      buildConfigurationList = C000 /* Build configuration list for PBXProject "RoomMeasurePro" */;
+      compatibilityVersion = "Xcode 15.0";
+      developmentRegion = en;
+      hasScannedForEncodings = 0;
+      knownRegions = (en, Base);
+      mainGroup = G000;
+      productRefGroup = G010 /* Products */;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (T000 /* RoomMeasurePro */);
+    };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+    R001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B015 /* Assets.xcassets in Resources */, B017 /* LaunchScreen.storyboard in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+    S001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B001 /* AppDelegate.swift in Sources */, B003 /* ViewController.swift in Sources */, B005 /* FloorPlanView.swift in Sources */, B007 /* Models.swift in Sources */, B009 /* PricingManager.swift in Sources */, B011 /* LineItemsViewController.swift in Sources */, B013 /* LocationSettingsViewController.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFileReference for product */
+    P000 /* RoomMeasurePro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoomMeasurePro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference for product */
+
+/* Begin XCBuildConfiguration section */
+    D000 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = RoomMeasurePro/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.example.RoomMeasurePro; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ENABLE_BITCODE = NO; }; name = Debug; };
+    D001 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = RoomMeasurePro/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.example.RoomMeasurePro; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ENABLE_BITCODE = NO; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+    C000 /* Build configuration list for PBXProject "RoomMeasurePro" */ = {isa = XCConfigurationList; buildConfigurations = (D000 /* Debug */, D001 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    C100 /* Build configuration list for PBXNativeTarget "RoomMeasurePro" */ = {isa = XCConfigurationList; buildConfigurations = (D000 /* Debug */, D001 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+  };
+  rootObject = PRJ /* Project object */;
+}
